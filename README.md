@@ -237,3 +237,7 @@ https://74.82.196.10:8000/register?aff=v17mHNYv
 MIT License © 2026 dujeongil-galaxy
 
 仅供消费与购车参考，数据为公开资料整理，请理性看待
+
+## 变更记录
+
+- 2026-12-04：首页友情链接「哈韩的一个理由」指向的仓库由 `a-reason-for-korea` 改名 `why-i-like-korea`，旧 Pages 路径 404，链接同步改新域名。仅改 `index.html` 一处 href。
