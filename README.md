@@ -253,9 +253,3 @@ MIT License © 2026 dujeongil-galaxy
 ## 变更记录
 
 - 2026-12-04：首页友情链接「哈韩的一个理由」指向的仓库由 `a-reason-for-korea` 改名 `why-i-like-korea`，旧 Pages 路径 404，链接同步改新域名。仅改 `index.html` 一处 href。
-
----
-
-## 友链
-
-- [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)：隧道大巴起火逃生决策模拟。跑长途、走山区高速前，值得先花九十秒过一遍。
