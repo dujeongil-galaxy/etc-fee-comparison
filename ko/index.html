@@ -1054,21 +1054,31 @@ render();
 
 
 <!-- 友情链接（2026-11-29 站长指令：挂除本站外的全部自有站点；各行业双休公司只挂双休购、qpet 与根域名不放） -->
-<section id="friend-links" style="max-width:760px;margin:32px auto 16px;padding:16px 18px;border:1px solid #e2e8f0;border-radius:12px;font-size:13px;line-height:1.9;color:#64748b">
-  <div style="font-weight:600;color:#334155;margin-bottom:8px">친구 링크</div>
-  <ul style="list-style:none;margin:0;padding:0;line-height:1.9">
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">ShuangxiuGo(쌍휴구)</a> <span style="color:#94a3b8">—— 업종별 주 2일 휴무 기업 명단과 브랜드 평가</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">푸톤계 병원 명단 조회</a> <span style="color:#94a3b8">—— 공개 데이터로 정리한 푸톤계 병원 명단</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">연애·결혼 데이터 출처 검증</a> <span style="color:#94a3b8">—— 데이터 검증과 사기 방지 안내</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">한국을 좋아하는 이유</a> <span style="color:#94a3b8">—— 고양이, 선의, 그리고 차분한 호감에 대하여</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">청두 지하철 16년</a> <span style="color:#94a3b8">—— 1개 노선에서 758km까지, 노선망 성장 시각화</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">게는 통증을 느낄까</a> <span style="color:#94a3b8">—— 갑각류 통증 관찰 노트</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">일본인 피해 사건 기록</a> <span style="color:#94a3b8">—— 도쿄 밀치기와 선전 흉기 사건의 공개 기록</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">터널 화재 탈출법</a> <span style="color:#94a3b8">—— 3초 판단과 1분 체크리스트</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">인터넷 중독 교정시설 이후</a> <span style="color:#94a3b8">—— 2016년 자오둥 사건 기록과 연표</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">터널 · 90초</a> <span style="color:#94a3b8">—— 90초 탈출 시뮬: 돌발 상황이 본선을 분기, 4개 언어</span></li>
-  <li style="margin:8px 0"><a href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">투자·재테크 5가지 공식 노트</a></li>
-  </ul>
+<style id="friend-links-cards">
+#friend-links{max-width:920px;margin:36px auto 16px;padding-top:22px;border-top:1px solid #e2e8f0}
+#friend-links .fl-head{font-size:12px;letter-spacing:.18em;color:#64748b;margin:0 0 14px;font-weight:600}
+#friend-links .fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+#friend-links .fl-card{display:block;padding:12px 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-decoration:none;transition:.18s}
+#friend-links .fl-card:hover{border-color:#94a3b8;background:#f8fafc;transform:translateY(-1px)}
+#friend-links .fl-card b{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#059669}
+#friend-links .fl-card span{display:block;font-size:11.5px;color:#64748b;line-height:1.6}
+@media(max-width:640px){#friend-links .fl-grid{grid-template-columns:1fr}}
+</style>
+<section id="friend-links">
+  <h3 class="fl-head">친구 링크</h3>
+  <div class="fl-grid">
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>슌슈고우 ShuangxiuGo</b><span>— 업종별 주 5일제 기업 목록 및 브랜드 평가</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>푸톈계 병원 목록 조회</b><span>— 공개 데이터로 정리한 푸톈계 병원 목록</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>연애 데이터 출처 확인</b><span>— 연애 데이터 검증 및 사기 방지 가이드</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>한국을 좋아하는 이유 하나</b><span>— 고양이와 선의, 그리고 깨어 있는 좋아함에 대해</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>청두 지하철 16년</b><span>— 1개 노선에서 758km까지의 노선망 성장 시각화</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>게는 고통을 느끼는가?</b><span>— 갑각류의 고통에 관한 관찰 노트</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>일본의 악성 사건 기록</b><span>— 도쿄 밀치기와 선전 흉기 사건의 공개 기록</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>터널 화재 대피법</b><span>— 터널 화재 생존 가이드: 3초 판단 + 1분 체크리스트</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>인터넷 중독 학교 이후</b><span>— 2016 자오둥 모친 살해 사건 기록과 타임라인</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>터널 · 90초</b><span>— 90초 탈출 시뮬: 돌발 상황이 본선을 분기, 4개 언어</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>개인 재테크 다섯 공식 노트</b></a>
+  </div>
 </section>
 </body>
 </html>

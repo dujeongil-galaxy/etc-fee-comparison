@@ -1054,21 +1054,31 @@ render();
 
 
 <!-- 友情链接（2026-11-29 站长指令：挂除本站外的全部自有站点；各行业双休公司只挂双休购、qpet 与根域名不放） -->
-<section id="friend-links" style="max-width:760px;margin:32px auto 16px;padding:16px 18px;border:1px solid #e2e8f0;border-radius:12px;font-size:13px;line-height:1.9;color:#64748b">
-  <div style="font-weight:600;color:#334155;margin-bottom:8px">Friend links</div>
-  <ul style="list-style:none;margin:0;padding:0;line-height:1.9">
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">ShuangxiuGo</a> <span style="color:#94a3b8">— Directory of two-day-off companies by industry, with brand ratings</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Putian Hospital List</a> <span style="color:#94a3b8">— Putian-group hospitals compiled from public data</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Dating Data Fact-Check</a> <span style="color:#94a3b8">— Sourcing checks on dating statistics, plus anti-scam rules</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">A Reason to Like Korea</a> <span style="color:#94a3b8">— On cats, kindness, and liking something clear-eyed</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Chengdu Metro: 16 Years</a> <span style="color:#94a3b8">— From one line to 758 km, visualised</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Can Crabs Feel Pain?</a> <span style="color:#94a3b8">— Notes on pain in crustaceans</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Records of Attacks on Japanese Victims</a> <span style="color:#94a3b8">— Public records of the Tokyo push and the Shenzhen stabbing</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Tunnel Fire: How to Get Out</a> <span style="color:#94a3b8">— A three-second decision and a one-minute checklist</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">After the Internet-Addiction Camps</a> <span style="color:#94a3b8">— Timeline and records of the 2016 Zhaodong case</span></li>
-  <li style="margin:8px 0"><a href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Tunnel · 90 Seconds</a> <span style="color:#94a3b8">— A 90-second escape sim: events branch the main line, four languages</span></li>
-  <li style="margin:8px 0"><a href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener" style="color:#059669;text-decoration:none;font-weight:500">Notes: Five Investment Formulas</a></li>
-  </ul>
+<style id="friend-links-cards">
+#friend-links{max-width:920px;margin:36px auto 16px;padding-top:22px;border-top:1px solid #e2e8f0}
+#friend-links .fl-head{font-size:12px;letter-spacing:.18em;color:#64748b;margin:0 0 14px;font-weight:600}
+#friend-links .fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+#friend-links .fl-card{display:block;padding:12px 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-decoration:none;transition:.18s}
+#friend-links .fl-card:hover{border-color:#94a3b8;background:#f8fafc;transform:translateY(-1px)}
+#friend-links .fl-card b{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#059669}
+#friend-links .fl-card span{display:block;font-size:11.5px;color:#64748b;line-height:1.6}
+@media(max-width:640px){#friend-links .fl-grid{grid-template-columns:1fr}}
+</style>
+<section id="friend-links">
+  <h3 class="fl-head">Friend links</h3>
+  <div class="fl-grid">
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>Shuangxiugou ShuangxiuGo</b><span>— a directory of two-day-week companies and brand ratings by industry</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>Putian hospital list lookup</b><span>— a list of Putian-group hospitals compiled from public data</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>Dating data provenance check</b><span>— dating data verification and anti-fraud guide</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>One reason to like Korea</b><span>— about cats, kindness and a clear-eyed fondness</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>Chengdu Metro 16 Years</b><span>— visualising a network from one line to 758 kilometres</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>Do crabs feel pain?</b><span>— notes on pain in crustaceans</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>Records of serious incidents in Japan</b><span>— public records of the Tokyo pushing and Shenzhen stabbing cases</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>How to escape a tunnel fire</b><span>— a tunnel fire self-rescue guide: three-second decision, one-minute checklist</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>After the internet-addiction camps</b><span>— the 2016 Zhaodong matricide case and timeline</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>Tunnel · 90 Seconds</b><span>— A 90-second escape sim: events branch the main line, four languages</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>Five formulas for personal finance notes</b></a>
+  </div>
 </section>
 </body>
 </html>
