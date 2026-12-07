@@ -10,6 +10,8 @@ The same highway ETC, the same urban navigation assist, the same seat-heating el
 Data collected in November 2026, continuously updated. Amounts fluctuate by model, region, and purchase entitlements; **before placing an order, always go by the official App / configuration page / purchase contract**.
 
 > **Accounting basis**: The whole site counts only "off-car costs," excluding the vehicle price; **money already paid does not enter this account** — money spent on intelligent driving back then is listed separately as sunk cost (it will not be refunded just because you get it as standard today; what you can keep is the entitlement itself: the one tied to the vehicle stays on the old car, the one tied to the account follows your account).
+> **CI push rule (added 2026-12-07, long-term)**: before every push, run the full local verification suite and confirm all CI checks pass — push only when everything is green. Never verify after pushing or fix a red CI afterwards; "broken after push" keeps triggering email alerts. README changes must also be synced across all four languages before pushing.
+
 
 > Online single-page version (readable on mobile, filterable by fee type): **https://dujeongil-galaxy.github.io/etc-fee-comparison/**
 
