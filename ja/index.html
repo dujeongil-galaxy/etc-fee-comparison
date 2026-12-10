@@ -1058,6 +1058,8 @@ render();
 <style id="friend-links-cards">
 #friend-links{max-width:920px;margin:36px auto 16px;padding-top:22px;border-top:1px solid #e2e8f0}
 #friend-links .fl-head{font-size:12px;letter-spacing:.18em;color:#64748b;margin:0 0 14px;font-weight:600}
+#friend-links .src-btn{display:inline-block;margin:0 0 14px;padding:7px 15px;border:1px solid #059669;border-radius:999px;background:#ecfdf5;color:#047857;font-size:12px;font-weight:600;text-decoration:none;transition:.18s}
+#friend-links .src-btn:hover{background:#d1fae5;transform:translateY(-1px)}
 #friend-links .fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 #friend-links .fl-card{display:block;padding:12px 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-decoration:none;transition:.18s}
 #friend-links .fl-card:hover{border-color:#94a3b8;background:#f8fafc;transform:translateY(-1px)}
@@ -1066,24 +1068,25 @@ render();
 @media(max-width:640px){#friend-links .fl-grid{grid-template-columns:1fr}}
 </style>
 <section id="friend-links">
-  <h3 class="fl-head">友情リンク</h3>
+  <h3 class="fl-head">相互リンク</h3>
+  <a class="src-btn" href="https://github.com/dujeongil-galaxy/etc-fee-comparison" target="_blank" rel="noopener" data-src-btn="1">ソースを見る ↗</a>
   <div class="fl-grid">
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/12321-complaint-guide/" target="_blank" rel="noopener"><b>12321 迷惑電話投诉ガイド</b><span>—— 迷惑電話の通報手順と記入のコツ</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>双休购（ShuangxiuGo）</b><span>— 週休二日の企業名簿とブランド評価</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>シャンシュゴウ ShuangxiuGo</b><span>— 業界別・週休2日企業名簿とブランド評価</span></a>
   <a class="fl-card" href="https://github.com/dujeongil-galaxy/git-github-tutorial" target="_blank" rel="noopener"><b>Git と GitHub チュートリアル</b><span>— Git と GitHub を基礎から解説（4言語）</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>トンネル・90秒</b><span>— 90秒の脱出シミュ：突発イベントが本筋を分岐、4言語</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>ネット依存矯正施設のその後</b><span>— 2016年肇東母親殺害事件の記録とタイムライン</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>トンネル火災の脱出方法</b><span>— トンネル火災自救ガイド：3秒判断＋1分チェックリスト</span></a>
-  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>投資・理財の5つの公式ノート</b></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>日本の悪質事件記録</b><span>—— 東京駅突き落としと深圳児童刺殺事件の公開記録</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>カニに痛覚はあるのか？</b><span>—— 甲殻類の痛み観察ノート</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>ハン韓の理由</b><span>—— 猫と善意、そして清醒な好き</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>成都地下鉄16年</b><span>— 成都地下鉄の路線網が16年で成長する様子を可視化</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>トンネル · 90秒</b><span>— 90秒の脱出シミュ：突発イベントが本筋を分岐、4言語</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>戒网瘾学校のあと</b><span>— 2016年肇東・母親殺害事件の記録と年表</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>トンネル火災からの逃生</b><span>— トンネル火災の自救ガイド：3秒の判断＋1分のチェックリスト</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>個人理財の5つの公式ノート</b></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>日本の悪質事件記録</b><span>— 東京の突き落としと深圳の刺殺事件の公開記録</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>カニは痛みを感じるのか？</b><span>— 甲殻類の痛みに関する観察ノート</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>韓国が好きな理由ひとつ</b><span>— 猫と善意と、目を覚ました好きについて</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>成都地下鉄16年</b><span>— 1路線から758キロへの路網成長の可視化</span></a>
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/" target="_blank" rel="noopener"><b>サイト首页</b><span>— 同じアカウントの全プロジェクトの入口</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>出会い系データの出典確認</b><span>— 出会い系データの検証と詐欺防止ガイド</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>莆田系病院リスト検索</b><span>— 公開データをもとにした莆田系病院のリスト</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>婚恋データの出所確認</b><span>— 婚恋データ検証と詐欺防止ガイド</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>莆田系病院リスト検索</b><span>— 公開データをもとにした莆田系病院リスト</span></a>
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/" target="_blank" rel="noopener"><b>南京2・23高層火災の検証</b><span>— 34階建ての電動バイク火災、煙突効果と責任の連鎖</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/" target="_blank" rel="noopener"><b>車検維権ガイド</b><span>— 車検トラブルの対応、証拠保全と申立て窓口</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/baoli-nianjian-weiquan" target="_blank" rel="noopener"><b>車検維権ガイド</b><span>— 車検トラブルの対応、証拠保全と申立て窓口</span></a>
   </div>
 </section>
 <!-- FLN-CARDS:END -->

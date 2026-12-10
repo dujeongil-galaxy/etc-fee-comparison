@@ -1058,6 +1058,8 @@ render();
 <style id="friend-links-cards">
 #friend-links{max-width:920px;margin:36px auto 16px;padding-top:22px;border-top:1px solid #e2e8f0}
 #friend-links .fl-head{font-size:12px;letter-spacing:.18em;color:#64748b;margin:0 0 14px;font-weight:600}
+#friend-links .src-btn{display:inline-block;margin:0 0 14px;padding:7px 15px;border:1px solid #059669;border-radius:999px;background:#ecfdf5;color:#047857;font-size:12px;font-weight:600;text-decoration:none;transition:.18s}
+#friend-links .src-btn:hover{background:#d1fae5;transform:translateY(-1px)}
 #friend-links .fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 #friend-links .fl-card{display:block;padding:12px 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-decoration:none;transition:.18s}
 #friend-links .fl-card:hover{border-color:#94a3b8;background:#f8fafc;transform:translateY(-1px)}
@@ -1067,23 +1069,24 @@ render();
 </style>
 <section id="friend-links">
   <h3 class="fl-head">친구 링크</h3>
+  <a class="src-btn" href="https://github.com/dujeongil-galaxy/etc-fee-comparison" target="_blank" rel="noopener" data-src-btn="1">소스 보기 ↗</a>
   <div class="fl-grid">
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/12321-complaint-guide/" target="_blank" rel="noopener"><b>12321 스팸전화 신고 가이드</b><span>— 스팸전화 신고 절차와 작성 요령</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>ShuangxiuGo(쌍휴구)</b><span>— 주 2일 휴무 기업 명단 및 브랜드 평가</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>슌슈고우 ShuangxiuGo</b><span>— 업종별 주 5일제 기업 목록 및 브랜드 평가</span></a>
   <a class="fl-card" href="https://github.com/dujeongil-galaxy/git-github-tutorial" target="_blank" rel="noopener"><b>Git·GitHub 튜토리얼</b><span>— Git과 GitHub를 기초부터 설명 (4개 언어)</span></a>
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>터널 · 90초</b><span>— 90초 탈출 시뮬: 돌발 상황이 본선을 분기, 4개 언어</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>넷중독 학교 이후</b><span>— 2016 자오둥 모친 살해 사건 기록과 타임라인</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>터널 화재 대피 방법</b><span>— 터널 화재 자구 가이드: 3초 판단 + 1분 체크리스트</span></a>
-  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>투자·재테크 다섯 공식 노트</b></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>일본 중대 사건 기록</b><span>—— 도쿄 역 밀치기·선전 초등학생 흉기 사건 공개 기록</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>게에게 통각이 있을까?</b><span>—— 갑각류 통증 관찰 노트</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>한국을 좋아하는 이유</b><span>— 고양이, 선의, 그리고 맑은 취향</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>청두 지하철 16년</b><span>— 청두 지하철 노선망 16년 성장 시각화</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>인터넷 중독 학교 이후</b><span>— 2016 자오둥 모친 살해 사건 기록과 타임라인</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>터널 화재 대피법</b><span>— 터널 화재 생존 가이드: 3초 판단 + 1분 체크리스트</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>개인 재테크 다섯 공식 노트</b></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>일본 중대 사건 기록</b><span>— 도쿄 밀치기와 선전 흉기 사건의 공개 기록</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/crab-pain/" target="_blank" rel="noopener"><b>게는 고통을 느끼는가?</b><span>— 갑각류의 고통에 관한 관찰 노트</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>한국을 좋아하는 이유 하나</b><span>— 고양이와 선의, 그리고 깨어 있는 좋아함에 대해</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>청두 지하철 16년</b><span>— 1개 노선에서 758km까지의 노선망 성장 시각화</span></a>
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/" target="_blank" rel="noopener"><b>프로젝트 홈페이지</b><span>— 같은 계정의 모든 프로젝트入口</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>데이트 데이터 출처 검증</b><span>— 데이트 데이터 검증 및 사기 예방 가이드</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>푸톤계 병원 명단 조회</b><span>— 공개 데이터로 정리한 푸톤계 병원 명단</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>연애 데이터 출처 확인</b><span>— 연애 데이터 검증 및 사기 방지 가이드</span></a>
+  <a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>푸톈계 병원 목록 조회</b><span>— 공개 데이터로 정리한 푸톈계 병원 목록</span></a>
   <a class="fl-card" href="https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/" target="_blank" rel="noopener"><b>난징 2·23 고층 화재 분석</b><span>— 34층 고층 EV 화재, 굴뚝 효과와 책임 구조</span></a>
-  <a class="fl-card" href="https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/" target="_blank" rel="noopener"><b>자동차 검사 권리 보호 가이드</b><span>— 현장 대응, 증거 확보와 신고 경로</span></a>
+  <a class="fl-card" href="https://github.com/dujeongil-galaxy/baoli-nianjian-weiquan" target="_blank" rel="noopener"><b>자동차 검사 권리 보호 가이드</b><span>— 현장 대응, 증거 확보와 신고 경로</span></a>
   </div>
 </section>
 <!-- FLN-CARDS:END -->
