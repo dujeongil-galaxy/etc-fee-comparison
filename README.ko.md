@@ -232,6 +232,7 @@
 ## 관련 프로젝트
 
 - [주 2일 휴무 조회 · 기업의 주 2일 휴무 등급 확인, 주 6일·격주 근무 혹사 공장 피하기](https://github.com/dujeongil-galaxy/shuangxiugou)
+- [자녀 교육 · Switch 환불 논쟁](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 모은 돈으로 산 콘솔이 환불된 자녀 교육 논의
 
 ## 면책 조항
 

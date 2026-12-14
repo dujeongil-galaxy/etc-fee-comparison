@@ -232,6 +232,7 @@
 ## 相关项目
 
 - [双休购 · 查公司双休评级，避雷单休大小周血汗工厂](https://github.com/dujeongil-galaxy/shuangxiugou)
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 攒钱买主机被退的亲子话题讨论
 
 ## 免责声明
 

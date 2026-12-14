@@ -232,6 +232,7 @@
 ## 関連プロジェクト
 
 - [双休购 · 企業の完全週休2日制評価を調べ、単休・大小週のブラック企業を避ける](https://github.com/dujeongil-galaxy/shuangxiugou)
+- [子育て · Switch 返金をめぐる議論](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — 貯めた本体を返品された親子の話題
 
 ## 免責事項
 

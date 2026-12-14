@@ -232,6 +232,7 @@ One more note: built-in ETC is not a necessity; it is worth activating if you of
 ## Related Projects
 
 - [Shuangxiugou · Check a company's two-day-week rating, avoid one-day-off and big/small-week sweatshops](https://github.com/dujeongil-galaxy/shuangxiugou)
+- [Parenting: The Switch Refund Debate](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/) — parenting and gaming views after a saved-up console was refunded
 
 ## Disclaimer
 
