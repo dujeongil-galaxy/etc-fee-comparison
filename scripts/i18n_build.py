@@ -28,10 +28,22 @@ ATTR_RE = re.compile(r'\b([a-zA-Z-]+)="([^"]*)"')
 MISSING = set()
 
 CSS = """  /* i18n-bar: 四语切换（注入生成器管理，勿手改） */
-  .i18n-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-  .i18n-bar a{display:inline-block;padding:4px 9px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);font-size:12px;line-height:1.5;text-decoration:none}
-  .i18n-bar a:hover{border-color:var(--green);color:var(--green)}
-  .i18n-bar a.on{background:var(--green);border-color:var(--green);color:#fff}
+  .i18n-bar{border-bottom:1px solid var(--line);background:var(--panel);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+  .i18n-bar__inner{max-width:var(--maxw);margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .i18n-bar__label{display:inline-flex;align-items:center;gap:7px;color:var(--faint);font-size:.76rem;font-weight:700;letter-spacing:.08em}
+  .i18n-bar__label svg{width:15px;height:15px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .i18n-bar__links{display:inline-flex;align-items:center;gap:3px;padding:3px;background:var(--panel-2);border:1px solid var(--line);border-radius:999px}
+  .i18n-bar a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:4px 12px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--muted);font-size:.8rem;font-weight:600;line-height:1.4;text-decoration:none;white-space:nowrap;transition:background .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease}
+  .i18n-bar a:hover{border-bottom-color:transparent;background:var(--green-bg);color:var(--accent)}
+  .i18n-bar a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .i18n-bar a.on{background:var(--panel);border-color:var(--line);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .i18n-bar a.on::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:6px;flex:none}
+  @media (max-width:520px){
+    .i18n-bar__inner{padding:8px 14px;gap:8px}
+    .i18n-bar__label{font-size:.72rem}
+    .i18n-bar__links{width:100%;justify-content:space-between}
+    .i18n-bar a{flex:1;padding:5px 6px;font-size:.78rem}
+  }
   /* /i18n-bar */
 """
 CSS_HEAD = '/* i18n-bar:'
@@ -61,7 +73,14 @@ def menu_html(lang, prefix=''):
         cur = ' class="on" aria-current="page"' if code == lang else ''
         label = {'zh': '中文', 'en': 'EN', 'ja': '日本語', 'ko': '한국어'}[code]
         links.append('<a href="%s" lang="%s"%s>%s</a>' % (href, code, cur, label))
-    return '<nav class="i18n-bar" aria-label="Language / 语言">\n    ' + '\n    '.join(links) + '\n  </nav>'
+    caption = {'zh': '语言', 'en': 'Language', 'ja': '言語', 'ko': '언어'}[lang]
+    globe = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>'
+    return ('<nav class="i18n-bar" aria-label="Language / 语言">\n'
+            '  <div class="i18n-bar__inner">\n'
+            '    <span class="i18n-bar__label">' + globe + caption + '</span>\n'
+            '    <div class="i18n-bar__links">\n      ' + '\n      '.join(links) + '\n    </div>\n'
+            '  </div>\n'
+            '</nav>')
 
 
 def hreflang_lines():
