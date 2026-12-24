@@ -3,6 +3,8 @@
 
 # Work Out These Costs Before You Buy a Car · ETC / Urban NOA / Additional Fees Compared Across Automakers
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 > The hardware comes installed from the factory, but the software costs extra to unlock — the built-in ETC is only the cheapest item in this round of "hardware pre-installed, pay to unlock." The bill for urban NOA is bigger, and heated seats have started charging by the month.
 
 The same highway ETC, the same urban navigation assist, the same seat-heating element can cost more than 10 times as much across different brands. This repository lays out the three kinds of money that are easy to overlook when buying a car in one table: **built-in ETC activation fee**, **urban NOA (urban-area navigation pilot) charges**, and **other additional fees (heated / ventilated / massaging seats, suspension, cockpit subscriptions, etc.)**, and marks the charging format of each item (one-time purchase / monthly subscription / standard on the whole vehicle) along with its source.
