@@ -1,3 +1,9 @@
+## 2026-12-25 · e39d34c · 修复根站同步剥掉四语友链译文
+
+- 根站友链机器人 `1d1a52d` 直接把中文渲染区块写进 en/ja/ko 生成页，剥掉整套本地化卡片与分类文案，`verify_i18n.py` 判红 `VERIFY FAIL (428)`。
+- 按 `scripts/i18n-data.tsv` 重跑 `i18n_build.py` 重建三语页，84 行改动逐项还原 126 处译文；根站同步真源 `7433a22` 已把本站标为 `noAutoSync: true`，避免复发。
+- 全量校验全绿：`verify_i18n.py` 568 键 / 4 页 + 5/5 故障注入，`verify-friendlinks.mjs`、`verify-friend-cards.mjs`、`verify-readme-i18n.mjs` 均通过。
+
 ## 2026-12-22 · d25d961 · 重做四语切换栏 UI
 
 - 旧语言栏是贴着视口左上角的裸 12px 胶囊串，与正文 `wrap` 不对齐、没有语义标签和当前语言指示。
