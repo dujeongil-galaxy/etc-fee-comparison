@@ -298,6 +298,7 @@ MIT License © 2026 dujeongil-galaxy
 - [家庭教育 · 懂事孩子吃亏话题](https://dujeongil-galaxy.github.io/docile-kid-loses-out/)
 - [深圳“网约车拒绝逆行”争议： 交警核查后的后续](https://dujeongil-galaxy.github.io/shenzhen-wrong-way-case/)
 - [宗教治国与女性地位](https://dujeongil-galaxy.github.io/theocracy-and-women/)
+- [HPV疫苗：家长签字拒绝后学校仍施压](https://dujeongil-galaxy.github.io/hpv-vaccine-school-pressure/)
 
 ### 数据 · 观察 · 随笔
 
