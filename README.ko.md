@@ -259,3 +259,15 @@ MIT License © 2026 dujeongil-galaxy
 ## 변경 기록
 
 - 2026-12-04: 홈페이지 친구 링크 「한국을 좋아하는 한 가지 이유」가 가리키는 저장소가 `a-reason-for-korea`에서 `why-i-like-korea`로 개명되어 기존 Pages 경로가 404가 됨에 따라 링크도 새 도메인으로 변경했다. `index.html`의 href 한 곳만 수정했다.
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目

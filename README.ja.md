@@ -259,3 +259,15 @@ MIT License © 2026 dujeongil-galaxy
 ## 変更履歴
 
 - 2026-12-04：トップページの相互リンク「韓国好きの理由」が指すリポジトリ名が `a-reason-for-korea` から `why-i-like-korea` に改名され、旧 Pages パスは404となったため、リンクを新しいドメインに変更。`index.html` の href 1か所のみの修正。
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目
